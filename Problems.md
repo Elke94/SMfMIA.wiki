@@ -1,2 +1,5 @@
 Limited image quality due to the open MRI-devices
-* Strong noise, low contrast, limited Field-of-View, local intensity inhomogeneities
+* Strong noise
+* Low contrast
+* Limited Field-of-View
+* Local intensity inhomogeneities
